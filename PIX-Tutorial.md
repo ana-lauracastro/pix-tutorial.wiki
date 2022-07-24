@@ -38,8 +38,10 @@ Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de
 ![Registrar ou trazer chaves](https://user-images.githubusercontent.com/67109533/180663436-dfce3241-3706-4a8b-9612-3613b373ce57.jpeg)
 
 3. Escolha sua chave, como "CPF", "Celular", "E-mail" ou "Chave aleatória";
+
 4. Para registrar através do "E-mail" e "Celular", será necessário verificar o código enviado para o celular
-ar ou para o e-mail para completar o cadastro;
+ ou para o e-mail para completar o cadastro;
+
 5. Pronto! Sua chave está cadastrada. :slightly_smiling_face:
 
 

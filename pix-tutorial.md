@@ -1,5 +1,5 @@
 # Como configurar sua chave Pix no Nubank
-Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de configurações, em ["Configurar chaves Pix"](https://github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-atrav%C3%A9s-do-menu-de-configura%C3%A7%C3%B5es), ou pela Área Pix, em ["Registrar ou trazer chaves"](github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-pela-Área-pix). Siga o passo a passo para cada registro:
+Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de configurações, em ["Configurar chaves Pix"](https://github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-atrav%C3%A9s-do-menu-de-configura%C3%A7%C3%B5es), ou pela Área Pix, em [TESTE](github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-pela-Área-pix). Siga o passo a passo para cada registro:
 
 ## Registrar chaves Pix no Nubank através do menu de configurações
 1. Abra seu app Nubank e entre na sua conta;
@@ -25,14 +25,20 @@ Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de
 6. Para registrar através do "E-mail" e "Celular", será necessário verificar o código enviado para o celular ou para o e-mail para completar o cadastro;
 7. Pronto! Sua chave está cadastrada. :slightly_smiling_face:
 
-***
 
 ## Registrar Chaves Pix no Nubank pela Área Pix
-1. Na tela inicial do app, acesse "Área Pix" no menu acima de "Meus cartões"
+1. Na tela inicial do app, acesse "Área Pix" no menu acima de "Meus cartões";
+
+![Área Pix](https://user-images.githubusercontent.com/67109533/180663325-c57f4af3-a7d2-47e7-8697-57b373a731d2.jpeg)
+
 2. Selecione "Registrar ou trazer chaves";
+
+![Registrar ou trazer chaves](https://user-images.githubusercontent.com/67109533/180663436-dfce3241-3706-4a8b-9612-3613b373ce57.jpeg)
+
 3. Escolha sua chave, como "CPF", "Celular", "E-mail" ou "Chave aleatória";
-4. Para registrar através do "E-mail" e "Celular", será necessário verificar o código enviado para o celular ou para o e-mail para completar o cadastro;
-5. Pronto! Sua chave está cadastrada :slightly_smiling_face:
+4. Para registrar através do "E-mail" e "Celular", será necessário verificar o código enviado para o celular
+ar ou para o e-mail para completar o cadastro;
+5. Pronto! Sua chave está cadastrada. :slightly_smiling_face:
 
 
 

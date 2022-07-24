@@ -30,7 +30,7 @@ Acesse o menu de configuração no seu aplicativo:
 7. Pronto! Sua chave está cadastrada. :slightly_smiling_face:
 
 
-## Registrar Chaves Pix no Nubank via Area Pix
+## Registrar Chaves Pix no Nubank via Área Pix
 1. Na tela inicial do app, acesse "Área Pix" no menu acima de "Meus cartões";
 
 ![Área Pix](https://user-images.githubusercontent.com/67109533/180663325-c57f4af3-a7d2-47e7-8697-57b373a731d2.jpeg)

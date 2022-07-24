@@ -1,5 +1,5 @@
 # Como configurar sua chave Pix no Nubank
-Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de configurações, em ["Configurar chaves Pix"](https://github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-atrav%C3%A9s-do-menu-de-configura%C3%A7%C3%B5es), ou pela Área Pix, em . Siga o passo a passo para cada registro:
+Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de configurações, em ["Configurar chaves Pix"](https://github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-atrav%C3%A9s-do-menu-de-configura%C3%A7%C3%B5es), ou pela Área Pix, em ["Registrar ou trazer chaves"](github.com/ana-lauracastro/pix-tutorial/wiki/pix-tutorial/_edit#registrar-chaves-pix-no-nubank-pela-Área-pix). Siga o passo a passo para cada registro:
 
 ## Registrar chaves Pix no Nubank através do menu de configurações
 1. Abra seu app Nubank e entre na sua conta;

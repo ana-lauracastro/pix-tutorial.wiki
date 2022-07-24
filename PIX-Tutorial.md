@@ -3,8 +3,6 @@ Existem dois caminhos para registrar suas chaves Pix no app Nubank: pelo menu de
 
 ## Registrar chaves Pix no Nubank via menu configurações
 
-Acesse o menu de configuração no seu aplicativo: 
-
 1. Abra seu app Nubank e entre na sua conta;
 
 ![Tela inicial - Nubank](https://user-images.githubusercontent.com/67109533/180647648-a7464fdf-7fe2-49c9-b75e-21e90d723444.jpeg)
